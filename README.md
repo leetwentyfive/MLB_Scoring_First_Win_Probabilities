@@ -8,7 +8,7 @@ The analysis found that scoring first is a stronger indicator of victory than mi
 
 One of the most notable findings was identifying a measurable impact of home‑field advantage. For a given inning and initial lead size, home teams averaged a 10.7% higher probability of winning than visiting teams who scored first under the same conditions.
 
-Both exploratory analysis and predictive modeling demonstrated that the timing and magnitude of the first lead had a significant impact on game outcomes. When games remained scoreless into the later innings, the first run gained incredible value. Likewise, initial multi-run leads substantially improved a team's chances of winning, with each additional run considerably increasing expected win probability. Model predictions also revealed a characteristic zigzag pattern between the top and bottom halves of innings, illustrating the influence of home-field advantage between Top and bottom halves of innings.
+Both exploratory analysis and predictive modeling demonstrated that the timing and magnitude of the first lead had a significant impact on game outcomes. When games remained scoreless into the later innings, the first run gained incredible value. Likewise, initial multi-run leads substantially improved a team's chances of winning, with each additional run considerably increasing expected win probability. Model predictions also revealed a characteristic zigzag pattern between the top and bottom halves of innings, illustrating the influence of home-field advantage.
 
 In the end, the models reinforced the earlier analysis: large initial leads matter, late initial leads matter, but regardless of when or by how much, scoring first matters.
 
