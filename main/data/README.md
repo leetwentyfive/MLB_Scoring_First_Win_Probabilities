@@ -1,0 +1,1 @@
+Designed MLB1998_to_2025.csv to collect regular season game data germane to the project. Investigated the codes needed to collect all games considered official, including shortened games. Identified the necessary game ID codes for playoff rounds, which changed/expanded during the time period collected.
