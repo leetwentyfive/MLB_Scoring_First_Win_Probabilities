@@ -13,10 +13,8 @@ Both exploratory analysis and predictive modeling demonstrated that the timing a
 In the end, the models reinforced the earlier analysis: large initial leads matter, late initial leads matter, but regardless of when or by how much, scoring first matters.
 
 ### Research Questions
-#### Question 1:
-Does scoring first in a Major League Baseball game increase a team's chances of winning?
-#### Question 2:
-Can game outcomes be predicted based on the inning and size of the first lead?
+* Does scoring first in a Major League Baseball game increase a team's chances of winning?
+* Can game outcomes be predicted based on the inning and size of the first lead?
 
 ### Key Findings
 - Team scoring first won nearly two-thirds of games
